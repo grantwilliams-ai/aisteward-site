@@ -1,0 +1,5 @@
+# The Cloudflare copy of the site stays out of search; aisteward.ai is the one address (2026-11-28).
+https://aisteward-site.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.aisteward-site.pages.dev/*
+  X-Robots-Tag: noindex
