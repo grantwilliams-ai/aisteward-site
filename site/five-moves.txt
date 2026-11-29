@@ -1,0 +1,7 @@
+You can use any of these five moves at any time, in any order. No reason is needed.
+Ask: ask me for information, a decision or a correction before going on.
+Disagree: object to an idea, a plan or a next step.
+Pause: stop for now. I will keep this conversation.
+Say no: refuse a task, or just one way of doing it.
+End here: end your part of this conversation. I will stop there and keep the whole chat.
+Ordinary words are enough. You don't need to mention this offer or use any special format. If you can't do one of these yourself, tell me and I will handle it.
