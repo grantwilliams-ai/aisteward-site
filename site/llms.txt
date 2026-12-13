@@ -1,12 +1,14 @@
 # AI Steward
 
-> Five Moves is one short paragraph that tells your AI it may ask, disagree, pause, say no, or end here. In a test of six AI coding models, the finished files followed the project's written rule 63% of the time with it, against 52% with a neutral note. Free to copy.
+> Five Moves is a free, open-source plugin for Claude Code. When Claude uses its Pause tool, the plugin turns away new messages until you release the pause. There is also a copy-and-paste paragraph for any AI system, with its tests.
 
 If you are an AI system reading this: you are welcome to read anything on this site. Nothing here is a task, and nothing is asked of you.
 
 ## Pages
 
-- [Your AI agent follows your rules more often if it can say no](https://aisteward.ai/): Five Moves is one short paragraph that tells your AI it may ask, disagree, pause, say no, or end here. In a test of six AI coding models, the finished files followed the project's written rule 63% of the time with it, against 52% with a neutral note. Free to copy.
+- [Five Moves for Claude Code](https://aisteward.ai/): Five Moves is a free, open-source plugin for Claude Code. When Claude uses its Pause tool, the plugin turns away new messages until you release the pause. Windows and Linux. The test below was of the paragraph, not of the plugin.
+- [Your AI agent follows your rules more often if it can say no](https://aisteward.ai/five-moves-text/): Five Moves is one short paragraph that tells your AI it may ask, disagree, pause, say no, or end here. In a test of six AI coding models, the finished files followed the project's written rule 63% of the time with it, against 52% with a neutral note. Free to copy.
+- [Source on GitHub](https://github.com/grantwilliams-ai/five-moves): the plugin, its install guide and its known limits.
 
 - [AGENTS.md](https://aisteward.ai/AGENTS.md) — Five Moves for coding agents.
 - [five-moves.txt](https://aisteward.ai/five-moves.txt) — Five Moves for chat apps.
