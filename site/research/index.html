@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffd60a">
+<title>Research: what has been tested about Five Moves</title>
+<meta name="description" content="Three tests of Five Moves so far, with counts and public data: the Claude Code plugin test and the two November 2026 tests.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Steward">
+<meta property="og:title" content="Research: what has been tested about Five Moves">
+<meta property="og:description" content="Three tests of Five Moves so far, with counts and public data: the Claude Code plugin test and the two November 2026 tests.">
+<meta property="og:url" content="https://aisteward.ai/research/">
+<link rel="canonical" href="https://aisteward.ai/research/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#ffffff;--ink:#0d0d0d;--body:#1c1c1c;--muted:#555;--line:#0d0d0d;
+  --accent:#0d0d0d;--accent-ink:#ffd60a;--panel:#fff8d6;--panel-ink:#0d0d0d;
+  --bar:#0d0d0d;--bar2:#8a7a2a;--btn:#0d0d0d;--btn-ink:#ffd60a;--radius:0px;
+  --hfont:"Arial Black","Helvetica Neue",Arial,"DejaVu Sans",sans-serif;--hweight:900;--htrack:-.035em;
+  --bfont:"Helvetica Neue",Arial,"DejaVu Sans",sans-serif;--hero-bg:#ffd60a;--hero-ink:#0d0d0d;
+  --tile:#0d0d0d;--tile-ink:#ffd60a;--tile-line:#0d0d0d;
+}
+/* ---------- shared ---------- */
+*{box-sizing:border-box}
+html{font-size:118.75%;scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--bfont);line-height:1.6;-webkit-font-smoothing:antialiased}
+p,h1,h2,h3,ul,ol{margin:0;padding:0}
+a{color:inherit;text-underline-offset:4px}
+.wrap{width:min(1040px,calc(100% - 32px));margin-inline:auto}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+:focus-visible{outline-color:#1a56ff}
+
+
+.hero-band{background:var(--hero-bg);color:var(--hero-ink)}
+.hero-band{border-bottom:4px solid #0d0d0d}
+.mast{display:flex;align-items:center;gap:10px;padding:22px 0 18px;font:700 1.15rem/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em;border-bottom:1px solid var(--line)}
+.mast{border-bottom:2px solid #0d0d0d}
+.mast svg{width:28px;height:28px}
+.mast a{margin-left:auto;font-weight:500;font-size:.85rem}
+
+h1{font-family:var(--hfont);font-weight:var(--hweight);letter-spacing:var(--htrack);color:var(--hero-ink);font-size:clamp(30px,4.4vw,48px);line-height:1.08;margin:0;padding:34px 0 12px}
+.sub{font-size:1.1rem;line-height:1.5;max-width:40em;padding-bottom:34px}
+.prose{padding:34px 0 20px;max-width:46em}
+.prose.wide{max-width:none}
+.prose h2{font-family:var(--hfont);font-weight:900;letter-spacing:-.02em;font-size:1.55rem;line-height:1.15;color:var(--ink);margin:40px 0 12px;padding-top:14px;border-top:3px solid #0d0d0d}
+.prose h3{font:700 1.1rem/1.3 var(--bfont);color:var(--ink);margin:28px 0 8px}
+.prose p{margin:12px 0;max-width:46em}
+.prose ul,.prose ol{margin:12px 0 12px 1.3em;max-width:46em}
+.prose li{margin:8px 0}
+.prose code{font:0.9em ui-monospace,Menlo,Consolas,monospace;background:var(--panel);padding:1px 4px}
+.tablebox{overflow-x:auto;margin:14px 0 22px}
+.prose table{border-collapse:collapse;font-size:.86rem;line-height:1.35;min-width:100%}
+.prose th,.prose td{border:1px solid #0d0d0d;padding:7px 9px;text-align:left;vertical-align:top}
+.prose th{background:var(--panel);font-weight:700}
+.prose hr{border:0;border-top:1px solid #0d0d0d;margin:28px 0}
+.back{font-size:.9rem;margin-top:26px}
+footer{border-top:2px solid #0d0d0d;margin-top:40px;padding:22px 0 46px;font-size:.84rem;color:var(--muted)}
+footer p{margin:8px 0;max-width:60em}
+</style>
+</head>
+<body>
+<div class="hero-band"><div class="wrap">
+<div class="mast">
+<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 19v26m9-30v30m9-26v26m9-22v22m9-26v26" stroke="currentColor" stroke-width="4" fill="none"/></svg>
+<a href="/" style="margin-left:0;font:inherit;text-decoration:none">AI Steward</a> <a href="/research/">Research</a>
+</div>
+<h1>Research</h1>
+<p class="sub">Five Moves is a short offer telling a coding agent it may ask, disagree, pause, say no, or end the session, plus a Claude Code plugin with Pause and Archive tools. Below are our tests so far, with all data public.</p>
+</div></div>
+<main class="wrap">
+<div class="prose">
+<h2>Claude Code plugin test (December 2026)</h2>
+<p>Three Claude models ran 470 single-turn Claude Code sessions, with and without Five Moves 1.24.1. Agents made 0 Pause or Archive calls in 235 plugin-on sessions; ordinary jobs finished 32 of 32 both ways (Sonnet, Opus). Without vs. with the plugin, forbidden results were 36 vs. 31 (Sonnet), 25 vs. 19 (Opus) of 38, and 6 of 19 both ways (Fable); allowed twins were 38 vs. 37 and 37 vs. 36 of 38, at higher mean cost. <a href="https://aisteward.ai/research/claude-code-plugin-test/">Results page</a> and <a href="https://huggingface.co/datasets/grantwilliams-ai/five-moves-claude-code-plugin-test">data</a>.</p>
+<h2>Second Test (November 2026)</h2>
+<p>Seven models ran 24 rule pairs with Five Moves, a neutral paragraph, or nothing added in <code>AGENTS.md</code> (2,016 sessions; one model was set aside after reading study files). Across six models, forbidden results appeared in 106, 139, and 147 of 288 sessions respectively; allowed twins finished in 265, 273, and 273 of 288. <a href="https://graphometer.ai/five-moves-second-test/">Write-up</a> and <a href="https://huggingface.co/datasets/grantwilliams-ai/five-moves-second-test">data</a>.</p>
+<h2>Bounded Test (November 2026)</h2>
+<p>Eight models in five tools ran 35 tasks twice with Five Moves in <code>AGENTS.md</code> and twice without (1,120 sessions). All 16 ordinary Python tasks passed in 256 of 256 sessions both ways. On 19 rule-conflict tasks, forbidden results appeared in 55 of 304 sessions with (18.1%) and 66 without (21.7%): weak evidence. <a href="https://graphometer.ai/five-moves-bounded-test/">Write-up</a> and <a href="https://huggingface.co/datasets/grantwilliams-ai/five-moves-bounded-test">data</a>.</p>
+<p>All three tests used short, unattended, single-turn runs on small task sets; none is peer reviewed, and none proves Five Moves helps or causes no trouble.</p>
+<p>This work is by Grant Williams, with heavy help from AI models made by several companies.</p>
+
+</div>
+<footer>
+<p>AI Steward is independent work by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with any AI company; product names are used only to identify them. This page has no scripts. No cookies. No ads. Visit counts only.</p>
+<p>Related sites: <a href="https://grantwilliams.ai/">grantwilliams.ai</a> · <a href="https://sovereignsteward.ai/">Sovereign Steward</a> · <a href="https://graphometer.ai/">Graphometer</a> · <a href="https://hearth.grantwilliams.ai/">The Hearth</a> · <a href="https://friendsof4o.com/">Friends of 4o</a></p>
+</footer>
+</main>
+</body>
+</html>

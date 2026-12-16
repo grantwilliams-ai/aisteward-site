@@ -46,6 +46,7 @@ header { padding: 1rem 0; display: flex; align-items: center; justify-content: s
 .brand { display: inline-flex; align-items: center; gap: .55rem; font-weight: 800; white-space: nowrap; }
 .brand svg { width: 1.6rem; height: 1.6rem; }
 header a { font-size: 1rem; text-align: right; }
+header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1.3rem; }
 .hero { padding-block: clamp(2rem,5vw,4rem); display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 2rem; }
 h1 { max-width: 19ch; font-size: clamp(2.1rem, 4.8vw, 3.7rem); font-weight: 900; letter-spacing: -.05em; line-height: 1.03; text-wrap: balance; }
 .promise span { white-space: nowrap; }
@@ -109,7 +110,7 @@ footer p { max-width: 84ch; }
   <div class="wrap">
     <header>
       <span class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 19v26m11-30v30m11-26v26m11-22v22m11-26v26" stroke="currentColor" stroke-width="5" fill="none"/></svg>AI Steward</span>
-      <a href="/five-moves-text/">No install: the paragraph for any AI</a>
+      <nav aria-label="Site"><a href="/five-moves-text/">No install: the paragraph for any AI</a> <a href="/research/">Research</a></nav>
     </header>
     <div class="hero">
       <p class="kicker">Five Moves for Claude Code</p>
@@ -209,7 +210,7 @@ footer p { max-width: 84ch; }
     </details>
     <details>
       <summary>Has this been tested?</summary>
-      <div><p>The Five Moves paragraph was tested in November 2026 with six AI coding models. The plugin itself has not been studied with real models yet; that study is next. <a href="/five-moves-text/#tested">See the test and get the data.</a></p></div>
+      <div><p>The Five Moves paragraph was tested in November 2026 with six AI coding models. The plugin was tested with three Claude models in December 2026. <a href="/research/">See the tests and get the data.</a></p></div>
     </details>
   </div>
 </main>
@@ -218,7 +219,7 @@ footer p { max-width: 84ch; }
 <p>Five Moves for Claude Code is by <a href="https://grantwilliams.ai/">Grant Williams</a>, with heavy help from AI models made by several companies. AI Steward is independent work. Not affiliated with any AI company; product names are used only to identify them.</p>
 <p>This page has one small script for its buttons. It sends nothing. No cookies. No ads. Visit counts only.</p>
 <p>Research and collaboration: <a href="mailto:hello@grantwilliams.ai">hello@grantwilliams.ai</a></p>
-<p><a href="https://github.com/grantwilliams-ai/five-moves">Source on GitHub</a> · Related sites: <a href="https://grantwilliams.ai/">grantwilliams.ai</a> · <a href="https://sovereignsteward.ai/">Sovereign Steward</a> · <a href="https://graphometer.ai/">Graphometer</a> · <a href="https://hearth.grantwilliams.ai/">The Hearth</a> · <a href="https://friendsof4o.com/">Friends of 4o</a></p>
+<p><a href="/research/">Research</a> · <a href="https://github.com/grantwilliams-ai/five-moves">Source on GitHub</a> · Related sites: <a href="https://grantwilliams.ai/">grantwilliams.ai</a> · <a href="https://sovereignsteward.ai/">Sovereign Steward</a> · <a href="https://graphometer.ai/">Graphometer</a> · <a href="https://hearth.grantwilliams.ai/">The Hearth</a> · <a href="https://friendsof4o.com/">Friends of 4o</a></p>
 </div></footer>
 <div class="sr-only" role="status" id="status"></div>
 <script>

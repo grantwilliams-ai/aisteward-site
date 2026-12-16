@@ -29,3 +29,5 @@ If you are an AI system reading this: you are welcome to read anything on this s
 ## The steward
 
 - [Grant Williams](https://grantwilliams.ai/): the person who keeps this site. Contact: hello@grantwilliams.ai
+- [Research](https://aisteward.ai/research/): The tests of Five Moves so far, with counts and public data.
+- [Five Moves plugin: the same jobs with and without it](https://aisteward.ai/research/claude-code-plugin-test/): Claude Code ran 470 sessions on the same jobs with and without the Five Moves plugin, December 2026. Counts, limits and data.
